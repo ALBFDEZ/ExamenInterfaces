@@ -1,0 +1,27 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PrimerExamen.Pages.ImagenPage"
+             Title="Imagen">
+
+	<ContentPage.ToolbarItems>
+		<ToolbarItem Text="Hola" Clicked="Toolbar_Hola_Clicked"/>
+	</ContentPage.ToolbarItems>
+
+	<VerticalStackLayout Padding="20" Spacing="20">
+
+		<Button Text="Cargar imagen"
+                Clicked="CargarImagen_Clicked"
+                HorizontalOptions="Center" />
+
+		<Image x:Name="img"
+               Aspect="AspectFit"
+               HeightRequest="300">
+			<Image.GestureRecognizers>
+				<TapGestureRecognizer NumberOfTapsRequired="2"
+                                      Tapped="Imagen_DobleClic"/>
+			</Image.GestureRecognizers>
+		</Image>
+
+	</VerticalStackLayout>
+
+</ContentPage>

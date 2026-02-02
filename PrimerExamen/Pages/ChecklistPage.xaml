@@ -1,0 +1,39 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PrimerExamen.Pages.ChecklistPage"
+             Title="Checklist">
+
+	<VerticalStackLayout Padding="20">
+
+		<HorizontalStackLayout>
+			<Entry x:Name="txtTarea" Placeholder="Nueva tarea" />
+			<Button Text="Nueva tarea" Clicked="Anadir_Clicked"/>
+		</HorizontalStackLayout>
+
+		<CollectionView x:Name="ListaTareas" SelectionMode="None">
+			<CollectionView.ItemTemplate>
+				<DataTemplate>
+					<Grid ColumnDefinitions="40,*,60">
+
+						<CheckBox Grid.Column="0"
+                                  IsChecked="{Binding IsChecked}" />
+
+						<Label Grid.Column="1"
+                               Text="{Binding Texto}" 
+                               VerticalOptions="Center"/>
+
+						<Button Grid.Column="2"
+                                Text="Borrar"
+                                Clicked="Borrar_Clicked"/>
+					</Grid>
+				</DataTemplate>
+			</CollectionView.ItemTemplate>
+		</CollectionView>
+
+		<Button Text="Eliminar seleccionados"
+                x:Name="btnEliminarSeleccionados"
+                Clicked="EliminarSeleccionados_Clicked"
+                IsVisible="False"/>
+
+	</VerticalStackLayout>
+</ContentPage>

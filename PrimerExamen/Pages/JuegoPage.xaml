@@ -1,0 +1,20 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PrimerExamen.Pages.JuegoPage"
+             Title="Juego">
+
+	<VerticalStackLayout Padding="20" Spacing="20">
+
+		<Label Text="Elige un numero"
+               FontSize="24"
+               HorizontalOptions="Center"/>
+
+		<HorizontalStackLayout Spacing="20" HorizontalOptions="Center">
+			<Button Text="1" Clicked="Numero_Clicked"/>
+			<Button Text="2" Clicked="Numero_Clicked"/>
+			<Button Text="3" Clicked="Numero_Clicked"/>
+		</HorizontalStackLayout>
+
+	</VerticalStackLayout>
+
+</ContentPage>
