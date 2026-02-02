@@ -16,8 +16,7 @@
 					<Grid ColumnDefinitions="40,*,60">
 
 						<CheckBox Grid.Column="0"
-                                  IsChecked="{Binding IsChecked}"
-                                  CheckedChanged="CheckBox_CheckedChanged"/>
+                                  IsChecked="{Binding IsChecked}" />
 
 						<Label Grid.Column="1"
                                Text="{Binding Texto}" 
