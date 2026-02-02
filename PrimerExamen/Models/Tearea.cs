@@ -2,6 +2,6 @@
 
 public class Tarea
 {
-	public string Texto { get; set; } = string.Empty;
+	public string Texto { get; set; }
 	public bool IsChecked { get; set; }
 }

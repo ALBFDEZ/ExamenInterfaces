@@ -16,10 +16,11 @@
 					<Grid ColumnDefinitions="40,*,60">
 
 						<CheckBox Grid.Column="0"
-                                  IsChecked="{Binding IsChecked}" />
+                                  IsChecked="{Binding IsChecked}"
+                                  CheckedChanged="CheckBox_CheckedChanged"/>
 
 						<Label Grid.Column="1"
-                               Text="{Binding Texto}" 
+                               Text="{Binding Texto}"
                                VerticalOptions="Center"/>
 
 						<Button Grid.Column="2"
